@@ -76,10 +76,15 @@ Most tools in this directory are privacy-friendly, no-signup utilities that run 
 
 [Free Headshot](https://freeheadshot.app) helps users compare professional AI headshot styles for LinkedIn, resumes, team pages, and personal branding.
 
+### StagePeek
+
+[StagePeek](https://stagepeek.live) lets concertgoers and event attendees preview interactive 3D and 2D stage views from specific venue sections across 201 arenas, stadiums, and theaters in the browser with no signup required (free first-seat viewer; optional Pro from $4.99).
+
 ## Suggested Starting Points
 
 - Need a business document: start with Business Template Hub, Invoice PDF, or Free Contract Maker.
 - Need SEO or AI workflow help: start with AI SEO Hub, Prompt Library, Flow Templates, or MinutesAI.
 - Need developer documentation visuals: start with Diagramgen.
+- Need to preview concert or arena stage sightlines before buying tickets: start with StagePeek.
 - Need creative assets: start with Free Mockup, Niche Logo, Free Tattoo, Free Room Redesign, or Free Headshot.
 
